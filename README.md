@@ -37,7 +37,6 @@ const proxy = createEconProxy({
       id: 'insee_melodi',
       name: 'INSEE MELoDI',
       baseUrl: 'https://api.insee.fr/melodi/file',
-      apiKey: process.env.INSEE_API_KEY
     }
   ]
 });
@@ -113,7 +112,6 @@ Each transformer is highly configurable:
   id: 'insee_melodi',
   name: 'INSEE MELoDI',
   baseUrl: 'https://api.insee.fr/melodi/file',
-  apiKey: 'your-api-key'
 }
 ```
 

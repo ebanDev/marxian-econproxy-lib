@@ -44,7 +44,6 @@ export function createEconProxy(config?: Partial<{
     id: string;
     name: string;
     baseUrl: string;
-    apiKey?: string;
     type?: string;
   }>;
   cacheEnabled: boolean;
@@ -58,7 +57,6 @@ export function createEconProxy(config?: Partial<{
         id: 'insee_melodi',
         name: 'INSEE MELoDI',
         baseUrl: 'https://api.insee.fr/melodi/file',
-        apiKey: undefined
       }
     ],
     cacheEnabled: true,
@@ -85,8 +83,7 @@ export function createEconProxy(config?: Partial<{
  *     {
  *       id: 'insee_melodi',
  *       name: 'INSEE MELoDI',
- *       baseUrl: 'https://api.insee.fr/melodi/file',
- *       apiKey: 'your-api-key'
+ *       baseUrl: 'https://api.insee.fr/melodi/file'
  *     }
  *   ]
  * });

@@ -28,7 +28,6 @@ export interface DataSourceConfig {
   id: string;
   name: string;
   baseUrl: string;
-  apiKey?: string;
   rateLimit?: number;
   metadata?: Record<string, any>;
   // Optional explicit type to choose a concrete implementation

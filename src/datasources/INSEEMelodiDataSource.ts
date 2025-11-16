@@ -343,18 +343,11 @@ export class INSEEMelodiDataSource extends BaseDataSource {
     try {
       let response = await fetch(url, {
         method: 'HEAD',
-        headers: {
-          ...(this.config.apiKey && { 'Authorization': `Bearer ${this.config.apiKey}` })
-        }
       });
       if (!response.ok) {
         // Fallback: try a tiny GET with range to avoid full download
         response = await fetch(url, {
           method: 'GET',
-          headers: {
-            'Range': 'bytes=0-64',
-            ...(this.config.apiKey && { 'Authorization': `Bearer ${this.config.apiKey}` })
-          }
         });
       }
       if (!response.ok) {

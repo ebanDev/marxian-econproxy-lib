@@ -1,0 +1,56 @@
+{
+  "name": "econproxy-lib",
+  "version": "0.1.0",
+  "description": "A TypeScript library for proxying national economic data sources and providing a framework for Marxian analysis",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "bun run --watch src/index.ts",
+    "test": "bun test",
+    "type-check": "bun x tsc --noEmit",
+    "examples:simple": "bun run examples/exploitation-rate-simple.ts",
+    "examples:advanced": "bun run examples/exploitation-rate-advanced.ts"
+  },
+  "keywords": [
+    "economics",
+    "marxian",
+    "data-proxy",
+    "statistics",
+    "analysis",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/econproxy-lib.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/econproxy-lib/issues"
+  },
+  "homepage": "https://github.com/username/econproxy-lib#readme",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "date-fns": "^2.30.0",
+    "lodash": "^4.17.21",
+    "fflate": "^0.8.2",
+    "jszip": "^3.10.1"
+  }
+}
